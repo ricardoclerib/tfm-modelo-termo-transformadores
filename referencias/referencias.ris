@@ -1,0 +1,428 @@
+TY  - JOUR
+AU  - Aciu, Ancuţa-Mihaela
+AU  - Enache, Sorin
+AU  - Niţu, Maria-Cristina
+TI  - A reviewed turn at of methods for determining the type of fault in power transformers based on dissolved gas analysis
+PY  - 2024
+JO  - Energies
+VL  - 17
+IS  - 10
+DO  - 10.3390/en17102331
+SP  - 2331
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Arlot, Sylvain
+AU  - Celisse, Alain
+TI  - A survey of cross-validation procedures for model selection
+PY  - 2010
+JO  - Statistics Surveys
+VL  - 4
+DO  - 10.1214/09-SS054
+SP  - 40
+EP  - 79
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Duval, Michel
+TI  - A review of faults detectable by gas-in-oil analysis in transformers
+PY  - 2002
+JO  - IEEE Electrical Insulation Magazine
+DO  - 10.1109/MEI.2002.1014963
+LA  - en
+ER  - 
+
+TY  - BOOK
+AU  - Fuller, Wayne A.
+TI  - Measurement error models
+PY  - 1987
+PB  - Wiley
+CY  - New York, NY
+T3  - Wiley series in probability and mathematical statistics
+SN  - 978-0-471-86187-4
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - International Electrotechnical Commission
+TI  - Power transformers — part 7: Loading guide for mineral-oil-immersed power transformers
+PY  - 2018
+PB  - International Electrotechnical Commission
+CY  - Geneva
+M1  - IEC 60076-7:2018, edition 2.0
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - International Electrotechnical Commission
+TI  - Mineral oil-filled electrical equipment in service — guidance on the interpretation of dissolved and free gases analysis
+PY  - 2022
+PB  - International Electrotechnical Commission
+CY  - Geneva
+M1  - IEC 60599:2022, edition 4.0
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - Institute of Electrical and Electronics Engineers
+TI  - IEEE guide for the interpretation of gases generated in mineral oil-immersed transformers
+PY  - 2019
+PB  - Institute of Electrical and Electronics Engineers
+CY  - New York, NY
+M1  - IEEE Std C57.104-2019
+DO  - 10.1109/IEEESTD.2019.8890040
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - Institute of Electrical and Electronics Engineers
+TI  - IEEE guide for loading mineral-oil-immersed transformers and step-voltage regulators
+PY  - 2012
+PB  - Institute of Electrical and Electronics Engineers
+CY  - New York, NY
+M1  - IEEE Std C57.91-2011
+DO  - 10.1109/IEEESTD.2012.6166928
+N1  - Edición de 2011, publicada el 7 de marzo de 2012
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - Institute of Electrical and Electronics Engineers
+TI  - IEEE guide for loading mineral-oil-immersed transformers and step-voltage regulators
+PY  - 2026
+PB  - Institute of Electrical and Electronics Engineers
+CY  - New York, NY
+M1  - IEEE Std C57.91-2025
+UR  - https://standards.ieee.org/ieee/C57.91/7163/
+N1  - Aprobada el 10 de septiembre de 2025 y publicada el 5 de marzo de 2026; sustituye a la edición de 2011
+LA  - en
+ER  - 
+
+TY  - RPRT
+AU  - IEEE Power System Relaying Committee
+TI  - Adaptive transformer thermal overload protection
+PY  - 1999
+PB  - IEEE Power System Relaying Committee
+M1  - Informe del grupo de trabajo K3, subcomité de subestaciones
+UR  - https://www.pes-psrc.org/kb/report/015.pdf
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Jardine, Andrew K. S.
+AU  - Lin, Daming
+AU  - Banjevic, Dragan
+TI  - A review on machinery diagnostics and prognostics implementing condition-based maintenance
+PY  - 2006
+JO  - Mechanical Systems and Signal Processing
+VL  - 20
+IS  - 7
+DO  - 10.1016/j.ymssp.2005.09.012
+SP  - 1483
+EP  - 1510
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Li, Shuaibing
+AU  - Li, Xinchen
+AU  - Cui, Yi
+AU  - Li, Hongwei
+TI  - Review of transformer health index from the perspective of survivability and condition assessment
+PY  - 2023
+JO  - Electronics
+VL  - 12
+IS  - 11
+DO  - 10.3390/electronics12112407
+SP  - 2407
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Lin, Lin
+AU  - Qiang, Chengdan
+AU  - Zhang, Hui
+AU  - Chen, Qingguo
+AU  - An, Zhen
+AU  - Xu, Weijie
+TI  - Review of studies on the hot spot temperature of oil-immersed transformers
+PY  - 2025
+JO  - Energies
+VL  - 18
+IS  - 1
+DO  - 10.3390/en18010074
+SP  - 74
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Molęda, Marek
+AU  - Małysiak-Mrozek, Bożena
+AU  - Ding, Weiping
+AU  - Sunderam, Vaidy
+AU  - Mrozek, Dariusz
+TI  - From corrective to predictive maintenance — a review of maintenance approaches for the power industry
+PY  - 2023
+JO  - Sensors
+VL  - 23
+IS  - 13
+DO  - 10.3390/s23135970
+SP  - 5970
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Quatrini, Elena
+AU  - Costantino, Francesco
+AU  - Di Gravio, Giulio
+AU  - Patriarca, Riccardo
+TI  - Condition-based maintenance — an extensive literature review
+PY  - 2020
+JO  - Machines
+VL  - 8
+IS  - 2
+DO  - 10.3390/machines8020031
+SP  - 31
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Staszewski, Lukasz
+AU  - Rebizant, Waldemar
+TI  - Quantifying overload risk: A parametric comparison of IEC 60076-7 and IEEE C57.91 standards for power transformers
+PY  - 2025
+JO  - Energies
+VL  - 18
+IS  - 24
+DO  - 10.3390/en18246469
+SP  - 6469
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Susa, Dejan
+AU  - Lehtonen, Matti
+AU  - Nordman, Hasse
+TI  - Dynamic thermal modelling of power transformers
+PY  - 2005
+JO  - IEEE Transactions on Power Delivery
+VL  - 20
+IS  - 1
+SP  - 197
+EP  - 204
+LA  - en
+DO  - 10.1109/TPWRD.2004.835255
+ER  - 
+
+TY  - JOUR
+AU  - Swift, Glenn
+AU  - Molinski, Tom S.
+AU  - Lehn, Waldemar
+TI  - A fundamental approach to transformer thermal modeling. I. Theory and equivalent circuit
+PY  - 2001
+JO  - IEEE Transactions on Power Delivery
+VL  - 16
+IS  - 2
+DO  - 10.1109/61.915478
+SP  - 171
+EP  - 175
+LA  - en
+ER  - 
+
+TY  - JOUR
+AU  - Swift, Glenn
+AU  - Molinski, Tom S.
+AU  - Bray, Robert
+AU  - Menzies, Richard
+TI  - A fundamental approach to transformer thermal modeling. II. Field verification
+PY  - 2001
+JO  - IEEE Transactions on Power Delivery
+VL  - 16
+IS  - 2
+DO  - 10.1109/61.915479
+SP  - 176
+EP  - 180
+LA  - en
+ER  -
+
+TY  - COMP
+AU  - Anthropic
+TI  - Claude
+PY  - 2026
+ET  - Opus 5.5
+N1  - Modelo de lenguaje de gran tamaño
+UR  - https://claude.ai
+ER  -
+
+TY  - JOUR
+AU  - Gelaro, Ronald
+AU  - McCarty, Will
+AU  - Suárez, Max J.
+AU  - Todling, Ricardo
+AU  - Molod, Andrea
+AU  - Takacs, Lawrence
+AU  - Randles, Cynthia A.
+AU  - Darmenov, Anton
+AU  - Bosilovich, Michael G.
+AU  - Reichle, Rolf
+AU  - Wargan, Krzysztof
+AU  - Coy, Lawrence
+AU  - Cullather, Richard
+AU  - Draper, Clara
+AU  - Akella, Santha
+AU  - Buchard, Virginie
+AU  - Conaty, Austin
+AU  - da Silva, Arlindo M.
+AU  - Gu, Wei
+AU  - Kim, Gi-Kong
+AU  - Koster, Randal
+AU  - Lucchesi, Robert
+AU  - Merkova, Dagmar
+AU  - Nielsen, Jon Eric
+AU  - Partyka, Gary
+AU  - Pawson, Steven
+AU  - Putman, William
+AU  - Rienecker, Michele
+AU  - Schubert, Siegfried D.
+AU  - Sienkiewicz, Meta
+AU  - Zhao, Bin
+TI  - The Modern-Era Retrospective Analysis for Research and Applications, Version 2 (MERRA-2)
+PY  - 2017
+JO  - Journal of Climate
+VL  - 30
+IS  - 14
+SP  - 5419
+EP  - 5454
+DO  - 10.1175/JCLI-D-16-0758.1
+ER  - 
+
+TY  - JOUR
+AU  - Hersbach, Hans
+AU  - Bell, Bill
+AU  - Berrisford, Paul
+AU  - Hirahara, Shoji
+AU  - Horányi, András
+AU  - Muñoz-Sabater, Joaquín
+AU  - Nicolas, Julien
+AU  - Peubey, Carole
+AU  - Radu, Raluca
+AU  - Schepers, Dinand
+AU  - Simmons, Adrian
+AU  - Soci, Cornel
+AU  - Abdalla, Saleh
+AU  - Abellan, Xavier
+AU  - Balsamo, Gianpaolo
+AU  - Bechtold, Peter
+AU  - Biavati, Gionata
+AU  - Bidlot, Jean
+AU  - Bonavita, Massimo
+AU  - De Chiara, Giovanna
+AU  - Dahlgren, Per
+AU  - Dee, Dick
+AU  - Diamantakis, Michail
+AU  - Dragani, Rossana
+AU  - Flemming, Johannes
+AU  - Forbes, Richard
+AU  - Fuentes, Manuel
+AU  - Geer, Alan
+AU  - Haimberger, Leopold
+AU  - Healy, Sean
+AU  - Hogan, Robin J.
+AU  - Hólm, Elías
+AU  - Janisková, Marta
+AU  - Keeley, Sarah
+AU  - Laloyaux, Patrick
+AU  - Lopez, Philippe
+AU  - Lupu, Cristina
+AU  - Radnoti, Gabor
+AU  - de Rosnay, Patricia
+AU  - Rozum, Iryna
+AU  - Vamborg, Freja
+AU  - Villaume, Sebastien
+AU  - Thépaut, Jean-Noël
+TI  - The ERA5 global reanalysis
+PY  - 2020
+JO  - Quarterly Journal of the Royal Meteorological Society
+VL  - 146
+IS  - 730
+SP  - 1999
+EP  - 2049
+DO  - 10.1002/qj.3803
+ER  - 
+
+TY  - BOOK
+AU  - Little, Roderick J. A.
+AU  - Rubin, Donald B.
+TI  - Statistical analysis with missing data
+ET  - 3
+PY  - 2019
+PB  - Wiley
+ER  - 
+
+TY  - BOOK
+AU  - Montgomery, Douglas C.
+TI  - Introduction to statistical quality control
+ET  - 8
+PY  - 2019
+PB  - Wiley
+ER  - 
+
+TY  - DATA
+AU  - NASA Langley Research Center
+TI  - Prediction Of Worldwide Energy Resources (POWER), datos diarios versión 2
+PY  - 2026
+UR  - https://power.larc.nasa.gov/
+Y2  - 2026-12-03
+ER  - 
+
+TY  - COMP
+AU  - Zippenfenig, Patrick
+TI  - Open-Meteo.com Weather API
+PY  - 2023
+PB  - Zenodo
+DO  - 10.5281/zenodo.7970649
+ER  -
+
+TY  - JOUR
+AU  - Djamali, Mohammad
+AU  - Tenbohlen, Stefan
+TI  - Malfunction detection of the cooling system in air-forced power transformers using online thermal monitoring
+PY  - 2017
+JO  - IEEE Transactions on Power Delivery
+VL  - 32
+IS  - 2
+SP  - 1058
+EP  - 1067
+DO  - 10.1109/TPWRD.2016.2597296
+ER  - 
+
+TY  - JOUR
+AU  - Lesieutre, Bernard C.
+AU  - Hagman, Wayne H.
+AU  - Kirtley, James L., Jr.
+TI  - An improved transformer top oil temperature model for use in an on-line monitoring and diagnostic system
+PY  - 1997
+JO  - IEEE Transactions on Power Delivery
+VL  - 12
+IS  - 1
+SP  - 249
+EP  - 256
+DO  - 10.1109/61.568247
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Lujia
+AU  - Zuo, Wanwan
+AU  - Yang, Zhi-Xin
+AU  - Zhang, Jianwen
+AU  - Cai, Zhenlu
+TI  - A method for fans' potential malfunction detection of ONAF transformer using top-oil temperature monitoring
+PY  - 2021
+JO  - IEEE Access
+VL  - 9
+SP  - 129881
+EP  - 129889
+DO  - 10.1109/ACCESS.2021.3114301
+ER  - 
