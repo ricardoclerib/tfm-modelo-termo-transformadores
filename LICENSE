@@ -1,0 +1,58 @@
+Licencias de este repositorio / Licenses of this repository
+============================================================
+
+Este repositorio acompaña al Trabajo Fin de Máster de Ricardo Eduardo Cleri
+Bravo presentado en la Universidad Internacional de La Rioja (2026). Tiene dos
+licencias, según el tipo de contenido:
+
+1. Código (generar_datos.py, analisis_TFM.py y demás archivos de programa):
+   licencia MIT, cuyo texto se reproduce abajo.
+
+2. Registros generados, resultados y figuras (carpetas datos/, resultados/ y
+   figuras/): licencia Creative Commons Atribución 4.0 Internacional
+   (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.es.
+   Pueden copiarse, redistribuirse y adaptarse para cualquier fin, citando al
+   autor y el Trabajo Fin de Máster.
+
+Quedan fuera de estas licencias:
+
+- Las series climáticas de la carpeta clima/, que pertenecen a sus
+  proveedores (Open-Meteo y NASA POWER) y se rigen por sus propias
+  condiciones, citadas en el README y en la memoria.
+- La memoria del Trabajo Fin de Máster, que no forma parte de este
+  repositorio.
+
+Los registros son simulados. Solo los datos de placa de las tres máquinas
+proceden de informes reales, y se publican sin marcas, nombres de subestación
+ni números de serie.
+
+This repository accompanies Ricardo Eduardo Cleri Bravo's Master's Thesis,
+submitted to Universidad Internacional de La Rioja (2026). The code is released
+under the MIT License below; the generated records, results and figures under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0). The
+climate series in clima/ remain under their providers' terms, and the thesis
+itself is not part of this repository.
+
+------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Ricardo Eduardo Cleri Bravo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
